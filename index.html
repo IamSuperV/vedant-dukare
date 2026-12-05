@@ -1,0 +1,244 @@
+<!doctype html><html lang="en" data-theme="day"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vedant Dukare | Software Product Engineer</title>
+<meta name="description" content="Software product engineer in Mumbai building Flutter apps and Node.js services.">
+<meta name="theme-color" content="#8fd3ff">
+<script>try{var t=localStorage.getItem('vd-theme');if(!t){var h=new Date().getHours();t=(h>=6&&h<18)?'day':'night'}document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--sky1:#6ec6ff;--sky2:#d9f2ff;--bg:#f4faff;--card:#ffffff;--ink:#12263f;--mut:#4b6079;--acc:#ff8a3d;--acc2:#2f7cf6;--line:rgba(18,38,63,.12);--chip:#eaf4ff;--shadow:0 10px 30px rgba(47,124,246,.12);--hill:#9bdc9a;--hill2:#7cc98a}
+[data-theme=night]{--sky1:#070b24;--sky2:#1b2250;--bg:#0b1030;--card:#131a42;--ink:#eaf0ff;--mut:#9fb0d9;--acc:#ffd36e;--acc2:#7c9cff;--line:rgba(180,200,255,.16);--chip:#1b2354;--shadow:0 10px 30px rgba(0,0,0,.35);--hill:#1b2a5a;--hill2:#142048}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--mut);font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;transition:background .8s,color .8s}
+a{color:inherit}
+h1,h2,h3,h4{color:var(--ink);margin:0}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));z-index:60}
+/* top nav */
+.top{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:999px;background:color-mix(in srgb,var(--card) 80%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);box-shadow:var(--shadow);max-width:calc(100% - 20px)}
+.top a{padding:7px 13px;border-radius:999px;text-decoration:none;font-size:13px;font-weight:600;color:var(--mut);transition:.2s;white-space:nowrap}
+.top a:hover,.top a.on{background:var(--ink);color:var(--bg)}
+#tg{all:unset;cursor:pointer;width:50px;height:28px;border-radius:99px;background:linear-gradient(90deg,#8fd3ff,#cfeeff);position:relative;flex:none;border:1px solid var(--line);transition:background .5s}
+[data-theme=night] #tg{background:linear-gradient(90deg,#1b2250,#3a3f7a)}
+#tg i{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#ffb21e;box-shadow:0 0 10px #ffb21e;transition:transform .5s cubic-bezier(.5,1.6,.5,1),background .5s,box-shadow .5s}
+[data-theme=night] #tg i{transform:translateX(22px);background:#f3f1e4;box-shadow:inset -5px -2px 0 #c9c6b0,0 0 8px #fff8}
+@media(max-width:620px){.top a.hm{display:none}}
+/* hero */
+.hero{position:relative;min-height:min(100vh,820px);overflow:hidden;background:linear-gradient(180deg,var(--sky1),var(--sky2) 85%);transition:background .8s;display:flex;align-items:center}
+.hero .in{position:relative;z-index:5;max-width:1100px;margin:0 auto;padding:110px 24px 220px;width:100%}
+.hero h1{font-size:clamp(38px,6.4vw,72px);line-height:1;letter-spacing:-2px}
+.hero h1 span{background:linear-gradient(100deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero h2{font-size:clamp(18px,3vw,26px);font-weight:600;margin-top:14px}
+.hero .term{font:15px ui-monospace,Menlo,monospace;color:var(--ink);margin-top:14px;min-height:24px}
+.hero .term i{display:inline-block;width:8px;height:16px;background:var(--acc);margin-left:3px;vertical-align:-2px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.hero p.blurb{max-width:440px;margin:14px 0 22px;color:var(--ink);opacity:.85;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:14px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s}
+.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn svg{width:18px;height:18px}
+.social{list-style:none;display:flex;gap:10px;padding:0;margin:0}
+.social a{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;color:var(--ink);background:color-mix(in srgb,var(--card) 70%,transparent);border:1px solid var(--line);transition:transform .25s cubic-bezier(.34,1.56,.64,1),background .2s}
+.social a:hover{transform:translateY(-4px) rotate(-6deg);background:var(--card)}
+.social svg{width:21px;height:21px}
+.hero .social{margin-top:26px}
+/* sky objects */
+.orb{position:absolute;z-index:2;right:5%;top:12%;width:130px;height:130px;cursor:pointer;transition:transform .9s cubic-bezier(.5,1.3,.5,1),opacity .6s;will-change:transform}
+.sun{position:absolute;inset:0;opacity:1;transition:opacity .6s,transform 1s}
+.sun .rays{position:absolute;inset:-40px;animation:spin 40s linear infinite}
+.sun .rays b{position:absolute;left:50%;top:50%;width:6px;height:200px;margin:-100px 0 0 -3px;border-radius:6px;background:linear-gradient(#ffd35a 0 28px,transparent 28px);transform:rotate(var(--r))}
+.sun .core{position:absolute;inset:25px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3b0,#ffc83d 60%,#ff9f1c);box-shadow:0 0 60px 20px rgba(255,200,60,.55);animation:pulse 4s ease-in-out infinite}
+.sun .face{position:absolute;left:50%;top:50%;transform:translate(-50%,-40%);font-size:0}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{transform:scale(1.06)}}
+.moon{position:absolute;inset:25px;border-radius:50%;background:#f6f3e0;box-shadow:0 0 50px 12px rgba(220,225,255,.35),inset -14px -8px 0 #dcd8bd;opacity:0;transform:scale(.6);transition:opacity .6s,transform 1s}
+.moon:before,.moon:after{content:"";position:absolute;border-radius:50%;background:#cfcbb0;opacity:.7}
+.moon:before{width:18px;height:18px;left:22px;top:28px}.moon:after{width:11px;height:11px;left:50px;top:62px}
+[data-theme=night] .sun{opacity:0;transform:translateY(80px) scale(.5)}
+[data-theme=night] .moon{opacity:1;transform:scale(1)}
+.cloud{position:absolute;z-index:1;width:150px;height:44px;background:#fff;border-radius:50px;opacity:.95;transition:opacity .8s;animation:drift linear infinite}
+.cloud:before,.cloud:after{content:"";position:absolute;background:#fff;border-radius:50%}
+.cloud:before{width:62px;height:62px;left:22px;top:-30px}.cloud:after{width:80px;height:80px;left:62px;top:-42px}
+[data-theme=night] .cloud{opacity:.08}
+@keyframes drift{from{transform:translateX(-260px)}to{transform:translateX(calc(100vw + 260px))}}
+.stars{position:absolute;inset:0;z-index:1;opacity:0;transition:opacity 1s}
+[data-theme=night] .stars{opacity:1}
+.stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2;transform:scale(.6)}}
+.shoot{position:absolute;z-index:1;top:12%;left:-10%;width:120px;height:2px;background:linear-gradient(90deg,transparent,#fff);opacity:0;transform:rotate(25deg)}
+[data-theme=night] .shoot{animation:sh 9s linear infinite 3s}
+@keyframes sh{0%{opacity:0;transform:translate(0,0) rotate(25deg)}3%{opacity:1}12%{opacity:0;transform:translate(70vw,32vw) rotate(25deg)}100%{opacity:0}}
+.bird{position:absolute;z-index:3;left:-60px;width:34px;height:18px;animation:fly linear infinite;transition:opacity .6s;cursor:pointer}
+.bird svg{width:100%;height:100%;overflow:visible}
+.bird path{fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transform-origin:50% 100%;animation:flap .5s ease-in-out infinite alternate}
+@keyframes flap{from{d:path("M2 12 Q10 0 17 10 Q24 0 32 12")}to{d:path("M2 6 Q10 12 17 10 Q24 12 32 6")}}
+@keyframes fly{0%{transform:translate(0,0)}25%{transform:translate(28vw,-24px)}50%{transform:translate(56vw,10px)}75%{transform:translate(84vw,-20px)}100%{transform:translate(calc(100vw + 120px),0)}}
+[data-theme=night] .bird{opacity:0}
+.bird.scare{animation-duration:2s!important}
+.bat{display:none}
+.ff{display:none;position:absolute;z-index:3;width:6px;height:6px;border-radius:50%;background:#ffe27a;box-shadow:0 0 12px 4px rgba(255,226,122,.7);opacity:0;animation:ff 7s ease-in-out infinite}
+[data-theme=night] .ff{display:block}
+@keyframes ff{0%,100%{transform:translate(0,0);opacity:.2}25%{transform:translate(30px,-20px);opacity:1}50%{transform:translate(60px,10px);opacity:.3}75%{transform:translate(20px,-30px);opacity:1}}
+.sea{position:absolute;left:0;right:0;bottom:-2px;z-index:4;height:210px;pointer-events:none;overflow:hidden}
+.w{position:absolute;left:0;bottom:0;width:200%;height:150px}
+.w path{transition:fill .8s}
+.w1{animation:wv 22s linear infinite;bottom:60px;opacity:.9}.w1 path{fill:var(--w1)}
+.w2{animation:wv 15s linear infinite reverse;bottom:30px}.w2 path{fill:var(--w2)}
+.w3{animation:wv 10s linear infinite;bottom:-4px}.w3 path{fill:var(--bg)}
+@keyframes wv{to{transform:translateX(-50%)}}
+:root{--w1:#5fb8f5;--w2:#2f8fe6}[data-theme=night]{--w1:#1d2a63;--w2:#141d4d}
+.boat{position:absolute;z-index:3;bottom:112px;left:-140px;width:110px;height:100px;animation:sail 38s linear infinite,bob 3.2s ease-in-out infinite;pointer-events:auto;cursor:pointer}
+.boat svg{width:100%;height:100%;overflow:visible}
+.boat .bm{stroke:#5b3a1e;stroke-width:3;fill:none}.boat .sl1{fill:#fff}.boat .sl2{fill:#ffe9c7}.boat .fl{fill:#ff5a4d}.boat .hull{fill:#8a4b1f}.boat .stripe{stroke:#ffd35a;stroke-width:3}.boat .win{fill:#ffe27a}
+[data-theme=night] .boat .sl1{fill:#e8ecff}[data-theme=night] .boat .sl2{fill:#b9c3f2}[data-theme=night] .boat .win{filter:drop-shadow(0 0 4px #ffe27a)}
+.boat .sl1,.boat .sl2{transform-origin:58px 80px;animation:bil 4s ease-in-out infinite alternate}
+@keyframes bil{from{transform:skewX(-2deg)}to{transform:skewX(3deg)}}
+@keyframes sail{from{left:-140px}to{left:calc(100% + 40px)}}
+@keyframes bob{0%,100%{margin-bottom:0;rotate:-2deg}50%{margin-bottom:8px;rotate:2deg}}
+.boat:hover{filter:brightness(1.1)}
+.btn.sail{background:linear-gradient(100deg,#ff8a3d,#ff5a7a);color:#fff}
+.sailnote{margin-top:14px;font-size:14px;color:var(--ink);opacity:.8}
+.isl{width:92px;height:54px;flex:none}
+.h .isl{margin-left:auto;order:3}
+.h:after{order:2}
+.voy{position:fixed;left:50%;bottom:12px;transform:translate(-50%,120px);width:min(760px,94vw);height:84px;z-index:55;border-radius:22px;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;transition:transform .6s cubic-bezier(.3,1.3,.5,1)}
+.voy.on{transform:translate(-50%,0)}
+.voy .sea2{position:absolute;left:0;right:0;bottom:0;height:34px;background:linear-gradient(var(--w1),var(--w2))}
+.voy .sea2:before{content:"";position:absolute;left:0;top:-8px;width:200%;height:12px;background:radial-gradient(circle at 12px 12px,var(--w1) 11px,transparent 12px) 0 0/24px 12px repeat-x;animation:wv 6s linear infinite}
+.vi{position:absolute;bottom:14px;transform:translateX(-50%);width:76px;text-align:center;text-decoration:none;color:var(--ink);font-size:11px;font-weight:700;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.vi svg{width:76px;height:44px;display:block;filter:saturate(.8);transition:filter .3s}
+.vi span{position:absolute;left:0;right:0;bottom:-13px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.4);letter-spacing:.3px}
+.vi:hover,.vi.on{transform:translateX(-50%) translateY(-4px)}.vi.on svg{filter:saturate(1.2)}
+.vb{position:absolute;bottom:20px;width:46px;height:42px;margin-left:-23px;z-index:2;transition:left .9s cubic-bezier(.45,.05,.3,1);pointer-events:none;animation:bob 3s ease-in-out infinite}
+.vb svg{width:100%;height:100%;overflow:visible}
+.vb .bm{stroke:#5b3a1e;stroke-width:3;fill:none}.vb .sl1{fill:#fff}.vb .sl2{fill:#ffe9c7}.vb .fl{fill:#ff5a4d}.vb .hull{fill:#8a4b1f}
+[data-theme=night] .vb .sl1{fill:#e8ecff}
+
+@media(max-width:560px){.isl{width:62px;height:36px}.vi{width:56px}.vi svg{width:56px;height:34px}.vi span{font-size:10px}}
+.hills{position:absolute;left:0;right:0;bottom:-2px;z-index:4;height:200px;pointer-events:none}
+.hills svg{position:absolute;bottom:0;width:100%;height:100%}
+.hills .h1{fill:var(--hill2);transition:fill .8s}.hills .h2{fill:var(--hill);transition:fill .8s}.hills .h3{fill:var(--bg);transition:fill .8s}
+/* main */
+main{max-width:1100px;margin:0 auto;padding:30px 24px 60px}
+section{padding:70px 0 10px;scroll-margin-top:50px}
+.h{display:flex;align-items:center;gap:14px;font-size:clamp(26px,4vw,38px);margin-bottom:28px;letter-spacing:-.5px}
+.h em{font:700 14px ui-monospace,monospace;font-style:normal;color:var(--bg);background:var(--acc);padding:4px 10px;border-radius:99px}
+.h:after{content:"";flex:1;height:2px;background:var(--line)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:-20px;position:relative;z-index:6}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.stat:hover{transform:translateY(-6px) rotate(-1deg)}
+.num{font-size:40px;font-weight:800;color:var(--acc);line-height:1}
+.lab{margin-top:6px;font-size:14px}
+/* about */
+#about p{font-size:18px;max-width:780px;color:var(--ink);opacity:.9}
+#about b.k{color:var(--acc)}
+/* cards */
+.cards{display:flex;flex-direction:column;gap:22px}
+#experience .cards{position:relative;padding-left:34px}
+#experience .cards:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:3px;background:linear-gradient(var(--acc),var(--acc2))}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 26px;box-shadow:var(--shadow);transition:transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+.card:hover{transform:translateY(-5px)}
+#experience .card:before{content:"";position:absolute;left:-33px;top:30px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:4px solid var(--acc)}
+.when{display:inline-block;font:700 12px ui-monospace,monospace;letter-spacing:.5px;color:var(--acc2);background:var(--chip);padding:4px 12px;border-radius:99px;margin-bottom:10px}
+.card h4{font-size:20px;line-height:1.3}.card h4 i{color:var(--acc);font-style:normal;margin:0 4px}
+.sub{color:var(--acc2);font-weight:600;margin:2px 0 6px}
+.pts{padding-left:18px;margin:12px 0}.pts li{margin:7px 0}.pts li::marker{color:var(--acc)}
+#experience .card:not(:first-child) .pts li:nth-child(n+3){display:none}
+#experience .card.open .pts li{display:list-item!important}
+.more{all:unset;cursor:pointer;color:var(--acc2);font-weight:700;font-size:14px;margin-top:4px;display:inline-block}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:12px 0 0}
+.tags li{font-size:13px;font-weight:600;padding:5px 12px;border-radius:99px;background:var(--chip);color:var(--ink);transition:transform .2s cubic-bezier(.34,1.56,.64,1),background .2s,color .2s}
+.tags li:hover{transform:translateY(-3px) scale(1.07);background:var(--acc);color:#1b1b1b}
+#projects .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr))}
+.proj{overflow:hidden}.proj:before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.pn{position:absolute;right:18px;top:8px;font:800 64px/1 ui-sans-serif;color:var(--ink);opacity:.06}
+.l{display:inline-flex;align-items:center;gap:6px;margin-top:20px;font-weight:700;color:var(--acc2);text-decoration:none}
+.l .arr{width:16px;height:16px;transition:transform .2s}.l:hover .arr{transform:translate(3px,-3px)}
+/* skills */
+#skills{display:block}
+.sk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.sk-h{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:800;font-size:17px}
+.sk-h svg{width:34px;height:34px;padding:7px;border-radius:11px;background:var(--acc);color:#1b1b1b}
+.edu{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}
+.edu h4{display:flex;align-items:center;gap:10px}.edu h4 svg{width:34px;height:34px;padding:7px;border-radius:11px;background:var(--acc2);color:#fff}
+.contact{background:linear-gradient(135deg,var(--acc2),#7c4dff);color:#fff;border-radius:28px;padding:44px 32px;text-align:center;box-shadow:var(--shadow)}
+.contact p{color:#fff;font-size:19px;max-width:520px;margin:0 auto 20px}
+.contact .btn{background:#fff;color:#12263f}
+.contact .small{font-size:14px;margin-top:20px;opacity:.9}.contact a.l{color:#fff;margin:0}
+footer{text-align:center;padding:40px 0 10px;font-size:14px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media(max-width:700px){.orb{right:4%;top:auto;bottom:130px;width:80px;height:80px}.top a{padding:7px 9px;font-size:12px}.top{gap:2px}.hero .in{padding-top:130px}.cta .btn{padding:11px 16px}}
+</style></head><body>
+<div id="bar"></div>
+
+<nav class="top"><a href="#about" data-s="about">About</a><a href="#experience" data-s="experience">Experience</a><a href="#projects" data-s="projects">Projects</a><a class="hm" href="#skills" data-s="skills">Skills</a><a href="#contact" data-s="contact">Contact</a><button id="tg" aria-label="Switch between day and night"><i></i></button></nav>
+<header class="hero" id="hero">
+<div class="stars" id="stars"></div><div class="shoot"></div>
+<div class="orb" id="orb" title="Tap to switch day/night"><div class="sun"><div class="rays" id="rays"></div><div class="core"></div></div><div class="moon"></div></div>
+<div class="cloud" style="top:14%;animation-duration:70s;animation-delay:-20s"></div>
+<div class="cloud" style="top:30%;transform:scale(.7);animation-duration:95s;animation-delay:-60s"></div>
+<div class="cloud" style="top:52%;transform:scale(1.2);animation-duration:120s;animation-delay:-5s"></div>
+<div id="birds"></div><div id="ffs"></div>
+<div class="in">
+<h1>Hi, I'm <span>Vedant Dukare</span></h1>
+<h2>Software Product Engineer</h2>
+<div class="term" aria-label="Flutter, Node.js, full-stack"><span id="ty"></span><i></i></div>
+<p class="blurb">I build cross-platform apps and backend services, from architecture to release.</p>
+<div class="cta"><a class="btn" href="mailto:vedantdukarejob@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Get in touch</a><a class="btn sail" href="https://iamsuperv.github.io/vedant-dukare-3d/" target="_blank" rel="noopener">&#9973; Sail my 3D world</a><a class="btn ghost" href="#projects">See my work</a></div>
+<ul class="social"><li><a href="https://github.com/IamSuperV" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a></li><li><a href="https://instagram.com/vedantdukkare" target="_blank" rel="noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a></li><li><a href="https://open.spotify.com/artist/3AiESBGeVa51WteWpiXOfD" target="_blank" rel="noreferrer" aria-label="Spotify"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm4.8 15.15a.65.65 0 0 1-.9.22c-2.46-1.5-5.55-1.84-9.2-1.01a.65.65 0 1 1-.29-1.27c3.99-.91 7.4-.52 10.17 1.16.31.19.4.59.22.9zm1.28-2.85a.82.82 0 0 1-1.13.27c-2.82-1.73-7.11-2.24-10.44-1.22a.82.82 0 1 1-.48-1.57c3.8-1.15 8.53-.59 11.78 1.4.38.23.5.74.27 1.12zm.11-2.97C14.8 8.8 9.2 8.6 5.97 9.58a.98.98 0 1 1-.57-1.88c3.72-1.13 9.9-.91 13.8 1.4a.98.98 0 0 1-1 1.7z"/></svg></a></li><li><a href="mailto:vedantdukarejob@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></li><li><a href="tel:+917972990251" aria-label="Phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a></li></ul>
+</div>
+<div class="sea"><div class="boat" id="boat" title="Sailing..."><svg viewBox="0 0 120 110"><path class="bm" d="M58 8 V84" /><path class="sl1" d="M60 10 Q92 40 98 76 H60z"/><path class="sl2" d="M56 22 Q34 46 24 76 H56z"/><path class="fl" d="M58 8 L74 14 L58 20z"/><path class="hull" d="M10 82 H110 Q100 104 80 104 H40 Q20 104 10 82z"/><path class="stripe" d="M14 88 H106"/><circle class="win" cx="45" cy="94" r="3"/><circle class="win" cx="60" cy="94" r="3"/><circle class="win" cx="75" cy="94" r="3"/></svg></div>
+<svg class="w w1" viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0 60 Q90 20 180 60 T360 60 T540 60 T720 60 T900 60 T1080 60 T1260 60 T1440 60 T1620 60 T1800 60 T1980 60 T2160 60 T2340 60 T2520 60 T2700 60 T2880 60 V200 H0z"/></svg><svg class="w w2" viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0 60 Q90 20 180 60 T360 60 T540 60 T720 60 T900 60 T1080 60 T1260 60 T1440 60 T1620 60 T1800 60 T1980 60 T2160 60 T2340 60 T2520 60 T2700 60 T2880 60 V200 H0z"/></svg><svg class="w w3" viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M0 60 Q90 20 180 60 T360 60 T540 60 T720 60 T900 60 T1080 60 T1260 60 T1440 60 T1620 60 T1800 60 T1980 60 T2160 60 T2340 60 T2520 60 T2700 60 T2880 60 V200 H0z"/></svg></div>
+</header>
+<main>
+<div class="stats"><div class="stat reveal"><div class="num" data-to="12" data-suf="">12</div><div class="lab">months in production</div></div><div class="stat reveal"><div class="num" data-to="40" data-suf="%">40%</div><div class="lab">faster KYC at Sayf</div></div><div class="stat reveal"><div class="num" data-to="46" data-suf="%">46%</div><div class="lab">avg reach lift, TalentPress</div></div><div class="stat reveal"><div class="num" data-to="500" data-suf="+">500+</div><div class="lab">unit tests, Prismo</div></div></div>
+<section id="about"><h3 class="h"><em>01</em>About</h3>
+<div class="reveal"><p>I'm a software product engineer based in Mumbai with hands-on experience building cross-platform applications, backend services, REST APIs and real-time product features using Flutter, Dart, Node.js, Express.js, Firebase and AWS.</p>
+<p>I take products from architecture and implementation through integration, testing, deployment and iterative improvement. I combine mobile and backend engineering with product ownership, user-focused problem solving and startup execution.</p>
+<p>Currently at <b class="k">Frootle India</b>, shipping Flutter apps and Node.js services. I hold a B.E. in Electronics &amp; Telecommunication from Mumbai University (2026, CGPA 7.8) and an AWS Certified Cloud Practitioner credential.</p></div></section>
+<section id="experience"><h3 class="h"><em>02</em>Experience</h3><div class="cards"><article class="card reveal"><div class="when">Jun 2026 — Present</div><div><h4>Software Product Engineer <i>·</i> Frootle India Pvt. Ltd.</h4><ul class="pts"><li>Own the company website end to end, driving it from architecture and build through release and ongoing improvement.</li><li>Own the website&#x27;s payment flow end to end, integrating payments into the customer journey and taking responsibility for the path where customers pay.</li><li>Run the full payment integration lifecycle myself: implementation, testing, debugging and release support, so the flow stays reliable and the experience stays smooth.</li><li>Develop and enhance product features across Flutter applications and Node.js services, contributing to both client-side experiences and backend functionality.</li><li>Build and maintain reusable Flutter components, application flows and state-driven interfaces with a focus on responsive UX, maintainability and performance.</li><li>Design, implement and integrate backend functionality using Node.js and REST APIs, connecting application workflows with databases and third-party services.</li><li>Work across the product lifecycle, from requirements to implementation, debugging, testing and release support.</li><li>Collaborate with product and engineering stakeholders to troubleshoot issues, improve workflows and deliver iterative enhancements.</li></ul><ul class="tags"><li>Flutter</li><li>Node.js</li><li>REST APIs</li></ul></div></article><article class="card reveal"><div class="when">Jul 2024 — Jan 2025</div><div><h4>Software Development Engineer Intern <i>·</i> Sayf, Mumbai</h4><ul class="pts"><li>Integrated Cashfree Payment Gateway end-to-end, with secure transaction flows, error handling, fallback mechanisms and edge-case test coverage in a live production environment.</li><li>Implemented HyperKYC SDK for automated user onboarding, reducing identity verification time by 40%.</li><li>Redesigned mobile UI components with responsive design and accessibility practices; used Google Analytics and crash profiling to find and resolve production stability issues.</li><li>Worked with product and design teams in an Agile/Scrum environment to ship user-feedback-driven features end-to-end.</li></ul><ul class="tags"><li>Cashfree</li><li>HyperKYC</li><li>Google Analytics</li></ul></div></article><article class="card reveal"><div class="when">2020 — 2022</div><div><h4>Founder &amp; Product Lead <i>·</i> TalentPress</h4><ul class="pts"><li>Founded and architected a full-stack content-creator growth platform with Node.js, Firebase and MySQL; owned system design, deployment and infrastructure.</li><li>Onboarded and mentored 30+ content creators and influencers with personalised SEO analysis, platform-algorithm coaching and data-driven growth strategies.</li><li>Helped drive an average 46% increase in viewership and audience reach across the creator cohort.</li><li>Analysed engagement metrics and user behaviour to iterate on features and improve creator retention.</li></ul><ul class="tags"><li>Node.js</li><li>Firebase</li><li>MySQL</li></ul></div></article></div></section>
+<section id="projects"><h3 class="h"><em>03</em>Projects</h3><div class="cards"><article class="card proj reveal" data-n="01"><div class="pn">01</div><div><h4>Zenoa</h4><div class="sub">Live Multiplayer Intelligence Platform</div><ul class="pts"><li>Gamified intelligence-assessment platform with real-time ranked matchmaking, XP progression across five intelligence pillars, global leaderboards and tier-based achievements.</li><li>Full-stack architecture: Flutter MVVM client, Node.js/Express REST API, Firestore, Cloud Functions and a WebSocket matchmaking engine built from scratch.</li><li>Owned product decisions, UX, gamification mechanics, performance optimisation and game balancing; launched Season 1: Awakening.</li></ul><ul class="tags"><li>Flutter</li><li>Node.js</li><li>Express.js</li><li>Firebase</li><li>Firestore</li><li>WebSockets</li><li>Cloud Functions</li><li>Vercel</li></ul></div></article><article class="card proj reveal" data-n="02"><div class="pn">02</div><div><h4>Alumify</h4><div class="sub">Student–Alumni Networking Platform · Smart India Hackathon Finalist</div><ul class="pts"><li>Cross-platform mobile app for student–alumni networking with authentication, real-time data sync and API-driven networking features for iOS and Android.</li><li>Recognised as a Smart India Hackathon finalist.</li></ul><ul class="tags"><li>Flutter</li><li>Firebase</li></ul></div></article><article class="card proj reveal" data-n="03"><div class="pn">03</div><div><h4>Prismo</h4><div class="sub">Fake Profile Detection &amp; Automated Greenhouse IoT System</div><ul class="pts"><li>Backend validation logic with 500+ unit test cases covering accuracy, edge-case robustness and performance benchmarking.</li><li>Arduino-based IoT system with real-time sensor monitoring, automated actuator control and fail-safe mechanisms.</li></ul><ul class="tags"><li>Backend Validation</li><li>Arduino</li><li>Real-time Sensors</li></ul></div></article></div><a class="l" href="https://github.com/IamSuperV" target="_blank" rel="noreferrer">More code on GitHub<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></section>
+<section id="skills"><h3 class="h"><em>04</em>Skills</h3><div class="sk-grid"><div class="skill reveal"><div class="sk-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>Languages</span></div><ul class="tags"><li>Dart</li><li>JavaScript</li><li>Python</li><li>Swift</li><li>Kotlin</li><li>SQL</li></ul></div><div class="skill reveal"><div class="sk-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span>Mobile &amp; Frontend</span></div><ul class="tags"><li>Flutter</li><li>MVVM</li><li>Clean Architecture</li><li>React</li><li>SwiftUI</li><li>Responsive UI</li><li>State Management</li></ul></div><div class="skill reveal"><div class="sk-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg><span>Backend &amp; APIs</span></div><ul class="tags"><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>WebSockets</li><li>Firebase Cloud Functions</li><li>Authentication &amp; Authorization</li></ul></div><div class="skill reveal"><div class="sk-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 9.5 4.25 4.25 0 0 1 17.5 18z"/></svg><span>Cloud &amp; Databases</span></div><ul class="tags"><li>Firebase (Firestore, Realtime DB, Auth)</li><li>AWS (EC2, Lambda, S3)</li><li>MySQL</li><li>Vercel</li><li>CI/CD</li></ul></div><div class="skill reveal"><div class="sk-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a4 4 0 0 0-5 5L3 18l3 3 6.5-6.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span>Tools &amp; Practices</span></div><ul class="tags"><li>Git</li><li>GitHub</li><li>Postman</li><li>Figma</li><li>Agile/Scrum</li><li>Unit Testing</li><li>Code Review</li><li>Google Analytics</li><li>Crash Profiling</li></ul></div><div class="skill reveal"><div class="sk-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></svg><span>Integrations</span></div><ul class="tags"><li>Cashfree Payment Gateway</li><li>HyperKYC SDK</li><li>Third-party SDK Integration</li></ul></div>
+<div class="edu reveal"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>Education &amp; achievements</h4><ul class="pts"><li>Mumbai University, B.E. Electronics &amp; Telecommunication, May 2026, CGPA 7.8</li><li>AWS Certified Cloud Practitioner</li><li>Smart India Hackathon Finalist (Alumify)</li><li>Data Structures &amp; Algorithms, Abdul Bari (Udemy)</li></ul></div></div></section>
+<section id="contact"><h3 class="h"><em>05</em>Get in touch</h3><div class="contact reveal"><p>I'm open to software engineering roles. If you think I could be useful on your team, I'd like to hear from you.</p>
+<a class="btn" href="mailto:vedantdukarejob@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>vedantdukarejob@gmail.com</a>
+<p class="small">+91 79729 90251 · <a class="l" href="https://github.com/IamSuperV" target="_blank" rel="noreferrer">github.com/IamSuperV</a></p></div></section>
+<footer>Vedant Dukare · Mumbai, India</footer>
+</main>
+<script>
+(function(){
+var d=document,rm=matchMedia('(prefers-reduced-motion:reduce)').matches,R=document.documentElement;
+// theme
+function setT(t){R.dataset.theme=t;try{localStorage.setItem('vd-theme',t)}catch(e){}d.querySelector('meta[name=theme-color]').content=t=='day'?'#8fd3ff':'#070b24'}
+function flip(){setT(R.dataset.theme=='day'?'night':'day')}
+d.getElementById('tg').onclick=flip;d.getElementById('orb').onclick=flip;
+// sun rays
+var rays=d.getElementById('rays');for(var i=0;i<12;i++){var b=d.createElement('b');b.style.setProperty('--r',i*30+'deg');rays.appendChild(b)}
+// stars, birds, fireflies
+var st=d.getElementById('stars');for(i=0;i<90;i++){var s=d.createElement('i');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*75+'%';s.style.animationDelay=Math.random()*3+'s';var z=Math.random()*2+1.5;s.style.width=s.style.height=z+'px';st.appendChild(s)}
+var bw=d.getElementById('birds'),bs='<svg viewBox="0 0 34 18"><path d="M2 12 Q10 0 17 10 Q24 0 32 12"/></svg>';
+for(i=0;i<7;i++){var e=d.createElement('div');e.className='bird';e.innerHTML=bs;e.style.top=(8+Math.random()*45)+'%';var sc=.7+Math.random()*.9;e.style.width=34*sc+'px';e.style.height=18*sc+'px';e.style.animationDuration=(22+Math.random()*26)+'s';e.style.animationDelay=(-Math.random()*40)+'s';e.onclick=function(){this.classList.add('scare');var t=this;setTimeout(function(){t.classList.remove('scare')},2500)};bw.appendChild(e)}
+var ff=d.getElementById('ffs');for(i=0;i<16;i++){var f=d.createElement('div');f.className='ff';f.style.left=Math.random()*100+'%';f.style.top=(45+Math.random()*40)+'%';f.style.animationDelay=(-Math.random()*7)+'s';f.style.animationDuration=(5+Math.random()*5)+'s';ff.appendChild(f)}
+d.getElementById('boat').onclick=function(){window.open('https://iamsuperv.github.io/vedant-dukare-3d/','_blank','noopener')};
+
+// parallax sun
+var orb=d.getElementById('orb');if(!rm)addEventListener('pointermove',function(e){var x=(e.clientX/innerWidth-.5)*-24,y=(e.clientY/innerHeight-.5)*-16;orb.style.transform='translate('+x+'px,'+y+'px)'},{passive:true});
+// scroll bar
+var bar=d.getElementById('bar');function sp(){var h=d.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+'%'}addEventListener('scroll',sp,{passive:true});sp();
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1});
+d.querySelectorAll('.card,.skill,.edu,#about .reveal,#about p').forEach(function(el){el.classList.add('reveal')});
+d.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)});
+// nav highlight
+var links=[].slice.call(d.querySelectorAll('.top a[data-s]'));
+var so=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)links.forEach(function(a){a.classList.toggle('on',a.dataset.s===x.target.id)})})},{rootMargin:'-40% 0px -55% 0px'});
+d.querySelectorAll('section').forEach(function(s){so.observe(s)});
+// show more on older jobs
+d.querySelectorAll('#experience .card:not(:first-child)').forEach(function(c){var b=d.createElement('button');b.className='more';b.textContent='Show more';b.onclick=function(){c.classList.toggle('open');b.textContent=c.classList.contains('open')?'Show less':'Show more'};c.lastElementChild.insertBefore(b,c.querySelector('.tags'))});
+// typing
+var words=['Flutter engineer','Node.js builder','full-stack shipper','product thinker'],ty=d.getElementById('ty'),wi=0,ci=0,del=false;
+function tick(){var w=words[wi];if(rm){ty.textContent='> '+words[0];return}ci+=del?-1:1;ty.textContent='> '+w.slice(0,ci);var t=del?35:75;if(!del&&ci===w.length){del=true;t=1400}else if(del&&ci===0){del=false;wi=(wi+1)%words.length;t=300}setTimeout(tick,t)}tick();
+// count up
+d.querySelectorAll('.num').forEach(function(n){var to=+n.dataset.to,suf=n.dataset.suf;if(rm)return;n.textContent='0'+suf;new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();var s=performance.now();(function f(t){var p=Math.min((t-s)/1200,1);n.textContent=Math.round(to*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)})(s)}}).observe(n)});
+})();
+</script></body></html>
